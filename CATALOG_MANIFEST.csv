@@ -1,0 +1,29 @@
+standard,code,id_mm,id_tol_mm,cs_mm,cs_tol_mm,od_mm,occt_volume_mm3,volume_err_pct,step_file,typical_application
+SAE AS568D,AS568-006,2.9,0.13,1.78,0.08,6.46,36.587,0.0,step/as568/OXXRING_AS568-006_ID2.90_CS1.78mm.step,Miniature pneumatic & valve stem
+SAE AS568D,AS568-010,6.07,0.13,1.78,0.08,9.63,61.369,0.0,step/as568/OXXRING_AS568-010_ID6.07_CS1.78mm.step,Instrument fitting & micro-hydraulic
+SAE AS568D,AS568-012,9.25,0.13,1.78,0.08,12.81,86.229,0.0,step/as568/OXXRING_AS568-012_ID9.25_CS1.78mm.step,SAE -04 boss & compact manifold
+SAE AS568D,AS568-014,12.42,0.13,1.78,0.08,15.98,111.012,0.0,step/as568/OXXRING_AS568-014_ID12.42_CS1.78mm.step,Small cartridge valve & sensor
+SAE AS568D,AS568-110,9.19,0.13,2.62,0.08,14.43,200.029,0.0,step/as568/OXXRING_AS568-110_ID9.19_CS2.62mm.step,General pneumatic piston & rod
+SAE AS568D,AS568-114,15.54,0.23,2.62,0.08,20.78,307.58,0.0,step/as568/OXXRING_AS568-114_ID15.54_CS2.62mm.step,Hydraulic quick-disconnect & valve
+SAE AS568D,AS568-116,18.72,0.23,2.62,0.08,23.96,361.44,0.0,step/as568/OXXRING_AS568-116_ID18.72_CS2.62mm.step,Pump cartridge & manifold port
+SAE AS568D,AS568-120,25.07,0.25,2.62,0.08,30.31,468.992,0.0,step/as568/OXXRING_AS568-120_ID25.07_CS2.62mm.step,Industrial actuator static bore
+SAE AS568D,AS568-210,18.64,0.25,3.53,0.1,25.7,681.64,0.0,step/as568/OXXRING_AS568-210_ID18.64_CS3.53mm.step,Standard hydraulic flange & valve
+SAE AS568D,AS568-214,24.99,0.25,3.53,0.1,32.05,876.877,0.0,step/as568/OXXRING_AS568-214_ID24.99_CS3.53mm.step,Workhorse -2XX static/dynamic gland
+SAE AS568D,AS568-218,31.34,0.3,3.53,0.1,38.4,1072.114,0.0,step/as568/OXXRING_AS568-218_ID31.34_CS3.53mm.step,Hydraulic cylinder gland & cover
+SAE AS568D,AS568-222,37.69,0.38,3.53,0.1,44.75,1267.352,0.0,step/as568/OXXRING_AS568-222_ID37.69_CS3.53mm.step,Process pump & filter housing
+SAE AS568D,AS568-325,37.47,0.38,5.33,0.13,48.13,3000.115,0.0,step/as568/OXXRING_AS568-325_ID37.47_CS5.33mm.step,Heavy-duty hydraulic cylinder piston
+SAE AS568D,AS568-330,53.34,0.38,5.33,0.13,64.0,4112.541,0.0,step/as568/OXXRING_AS568-330_ID53.34_CS5.33mm.step,High-pressure flange & gearbox
+SAE AS568D,AS568-338,78.74,0.61,5.33,0.13,89.4,5892.983,0.0,step/as568/OXXRING_AS568-338_ID78.74_CS5.33mm.step,Large industrial housing static seal
+SAE AS568D,AS568-425,113.67,0.84,6.99,0.15,127.65,14546.464,0.0,step/as568/OXXRING_AS568-425_ID113.67_CS6.99mm.step,Heavy vessel flange & pipeline cover
+ISO 3601-1,ISO3601-M10x2.0,10.0,0.15,2.0,0.08,14.0,118.435,0.0,step/iso3601_metric/OXXRING_ISO3601-M10x2.0_ID10.00_CS2.00mm.step,Metric pneumatic & valve body
+ISO 3601-1,ISO3601-M12x2.0,12.0,0.17,2.0,0.08,16.0,138.174,0.0,step/iso3601_metric/OXXRING_ISO3601-M12x2.0_ID12.00_CS2.00mm.step,Metric hydraulic fitting & cartridge
+ISO 3601-1,ISO3601-M16x2.0,16.0,0.19,2.0,0.08,20.0,177.653,0.0,step/iso3601_metric/OXXRING_ISO3601-M16x2.0_ID16.00_CS2.00mm.step,Compact metric manifold bore
+ISO 3601-1,ISO3601-M20x2.5,20.0,0.22,2.5,0.09,25.0,346.978,0.0,step/iso3601_metric/OXXRING_ISO3601-M20x2.5_ID20.00_CS2.50mm.step,General metric shaft/piston seal
+ISO 3601-1,ISO3601-M25x2.5,25.0,0.25,2.5,0.09,30.0,424.085,0.0,step/iso3601_metric/OXXRING_ISO3601-M25x2.5_ID25.00_CS2.50mm.step,Metric actuator & pump housing
+ISO 3601-1,ISO3601-M25x3.0,25.0,0.25,3.0,0.09,31.0,621.785,0.0,step/iso3601_metric/OXXRING_ISO3601-M25x3.0_ID25.00_CS3.00mm.step,Heavy metric static radial bore
+ISO 3601-1,ISO3601-M30x3.0,30.0,0.29,3.0,0.09,36.0,732.818,0.0,step/iso3601_metric/OXXRING_ISO3601-M30x3.0_ID30.00_CS3.00mm.step,Metric flange & gear pump cover
+ISO 3601-1,ISO3601-M32x3.5,32.0,0.31,3.5,0.1,39.0,1073.011,0.0,step/iso3601_metric/OXXRING_ISO3601-M32x3.5_ID32.00_CS3.50mm.step,ISO metric hydraulic cylinder gland
+ISO 3601-1,ISO3601-M40x3.5,40.0,0.37,3.5,0.1,47.0,1314.816,0.0,step/iso3601_metric/OXXRING_ISO3601-M40x3.5_ID40.00_CS3.50mm.step,Metric process valve & strainer
+ISO 3601-1,ISO3601-M50x4.0,50.0,0.46,4.0,0.1,58.0,2131.835,0.0,step/iso3601_metric/OXXRING_ISO3601-M50x4.0_ID50.00_CS4.00mm.step,Industrial hydraulic manifold cover
+ISO 3601-1,ISO3601-M60x5.0,60.0,0.54,5.0,0.13,70.0,4009.527,0.0,step/iso3601_metric/OXXRING_ISO3601-M60x5.0_ID60.00_CS5.00mm.step,Heavy-duty metric cylinder barrel
+ISO 3601-1,ISO3601-M80x5.0,80.0,0.7,5.0,0.13,90.0,5243.227,0.0,step/iso3601_metric/OXXRING_ISO3601-M80x5.0_ID80.00_CS5.00mm.step,Large metric vessel & pump flange

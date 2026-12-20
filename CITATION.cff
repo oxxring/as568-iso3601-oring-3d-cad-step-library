@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "OXXRING SAE AS568D & ISO 3601-1 Parametric 3D O-Ring and Cutaway Piston Gland STEP CAD Library"
+message: "If you use these verified STEP CAD models or gland cutaway reference assemblies in engineering designs or publications, please cite this repository."
+type: dataset
+authors:
+  - name: "OXXRING Technical Applications Team"
+    affiliation: "Sichuangda Technology Limited (Hong Kong)"
+    website: "https://oxxring.com"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/oxxring/as568-iso3601-oring-3d-cad-step-library"
+url: "https://oxxring.com/pages/size-guide"
+keywords:
+  - AS568
+  - ISO 3601
+  - O-ring
+  - STEP CAD
+  - hydraulic gland
+  - mechanical engineering
+  - sealing design
