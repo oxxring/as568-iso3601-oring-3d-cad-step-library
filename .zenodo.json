@@ -1,0 +1,39 @@
+{
+  "title": "OXXRING SAE AS568D & ISO 3601-1 Parametric 3D O-Ring and Cutaway Piston Gland STEP CAD Library",
+  "description": "Free MIT-licensed library of 30 metrology-verified 3D CAD models (.STEP AP214/ISO 10303-21 + watertight .STL) generated via OpenCASCADE 7.9.3 (0.000% analytical torus volume error, 0.000 mm OD/CS error, 0.000 mm^3 assembly interference). Includes 16 SAE AS568D inch O-rings (-006 to -425), 12 ISO 3601-1 metric O-rings (M10x2.0 to M80x5.0), and 2 volume-conserved AS568-214 cutaway static hydraulic piston gland assemblies comparing a standard safe groove (G = 4.80 mm) against a compact thermal groove-lock risk groove (G = 4.20 mm). Maintained by the OXXRING Technical Applications Team (https://oxxring.com).",
+  "upload_type": "dataset",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "OXXRING Technical Applications Team",
+      "affiliation": "Sichuangda Technology Limited (Hong Kong)"
+    }
+  ],
+  "keywords": [
+    "SAE AS568D",
+    "ISO 3601-1",
+    "O-ring 3D CAD",
+    "STEP AP214",
+    "hydraulic piston gland",
+    "thermal groove lock",
+    "mechanical engineering",
+    "elastomer sealing"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://oxxring.com/pages/size-guide",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.com/pages/o-ring-groove-design-calculator",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.com/blogs/knowledge-base/fkm-vs-epdm-vs-nbr-o-ring-selection-failure-guide",
+      "relation": "isCitedBy",
+      "scheme": "url"
+    }
+  ]
+}
