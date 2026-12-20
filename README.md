@@ -1,6 +1,11 @@
 # SAE AS568D & ISO 3601-1 3D O-Ring & Cutaway Piston Gland STEP CAD Library
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460466.svg)](https://doi.org/10.5281/zenodo.25460466)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0D9488.svg)](LICENSE)
+
 ![OXXRING AS568 & ISO 3601 3D CAD Hero Showcase](renders/OXXRING_AS568_ISO3601_3D_CAD_Hero_Showcase.png)
+
+> **Permanent CERN Zenodo Archive (DataCite DOI):** Concept DOI [`10.5281/zenodo.25460466`](https://doi.org/10.5281/zenodo.25460466) · Version `v1.0.1` DOI [`10.5281/zenodo.25460467`](https://doi.org/10.5281/zenodo.25460467)
 
 **Free, open-source, metrology-verified 3D CAD library (`.STEP` AP214/ISO 10303-21 + `.STL`)** of the 28 most widely used industrial **SAE AS568D inch** and **ISO 3601-1 metric** O-rings, paired with **2 cutaway hydraulic piston gland reference assemblies** demonstrating nominal thermal expansion clearance vs. compact-gland groove-lock risk.
 

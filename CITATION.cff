@@ -6,8 +6,9 @@ authors:
   - name: "OXXRING Technical Applications Team"
     affiliation: "Sichuangda Technology Limited (Hong Kong)"
     website: "https://oxxring.com"
-version: "1.0.0"
-date-released: "2026-12-20"
+version: "1.0.1"
+doi: "10.5281/zenodo.25460466"
+date-released: "2026-12-21"
 license: MIT
 repository-code: "https://github.com/oxxring/as568-iso3601-oring-3d-cad-step-library"
 url: "https://oxxring.com/pages/size-guide"
